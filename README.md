@@ -37,6 +37,11 @@ I'm always learning, experimenting, and improving the way I build software.
 **Product** &nbsp; `Product Discovery` `Technical Product Development`
 
 ### Featured Engineering Projects
+AI Interview Coach
+Software engineering practice & evaluation
+
+Interactive interview practice, rubric-based feedback, and progress tracking for software engineers.
+Python · FastAPI · React · TypeScript · SQLite · Pytest
 
 **[ZeeLM ↗](https://github.com/yakutswe/ZeeLM)** &nbsp; · &nbsp; **Local-first AI workspace**  
 Conversational AI, engineering tools, and product workflows.  
