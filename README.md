@@ -26,13 +26,15 @@ I'm always learning, experimenting, and improving the way I build software.
 
 ### Technical Expertise
 
-**Languages** &nbsp; `Python` `TypeScript` `JavaScript` `Java` `SQL`
+**Languages** &nbsp; `Python` `TypeScript` `JavaScript` `Go` `Rust` `C++` `Java` `SQL`
 
 **Full-stack** &nbsp; `React` `Next.js` `FastAPI` `REST APIs` `Microservices`
 
 **Data & cloud** &nbsp; `PostgreSQL` `PostGIS` `Redis` `AWS` `GCP` `Docker`
 
-**AI & ML** &nbsp; `LLMs` `RAG` `AI Agents` `Model Evaluation` 
+**AI & ML** &nbsp; `LLMs` `RAG` `AI Agents` `Tool Calling` `Model Evaluation` 
+
+**Engineering** &nbsp; `System Design` `Software Architecture` `Automated Testing` `CI/CD`
 
 **Product** &nbsp; `Product Discovery` `Technical Product Development`
 
