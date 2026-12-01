@@ -1,10 +1,10 @@
 <div align="center">
 
-<p><strong><font size="6">ZM</font></strong></p>
+<p><strong><font size="6">Zee Marte</font></strong></p>
 
-<strong>FULL-STACK ENGINEER · FORWARD DEPLOYED ENGINEERING · TECHNICAL PRODUCT LEADER</strong>
+<strong>Software Engineer · AI Systems · Forward Deployed Engineering</strong>
 
-<p>Building reliable AI systems, scalable platforms, and products that solve real problems. My work spans backend engineering, software architecture, AI agents, cloud infrastructure, and technical product development.</p>
+<p>I build software, explore AI, and turn complex technical challenges into practical solutions.</p>
 
 <sub>NEW YORK CITY</sub>
 
@@ -14,9 +14,10 @@
 
 ### About
 
-I'm a full-stack software engineer and technical product leader working across AI, backend systems, cloud infrastructure, and enterprise software, with a growing focus on Forward Deployed Engineering. I bring together an M.S. in Computer Science, an MBA, and a B.S. in Public Administration, along with additional coursework at the University of Manchester.
-
-I enjoy solving complex technical challenges and turning business needs into reliable, practical solutions from system architecture and AI development to deployment and product delivery. I'm always learning, building, and improving.
+I'm a software engineer with a background in AI, full-stack development, backend systems, cloud infrastructure, and technical product development.
+I hold an M.S. in Computer Science, an MBA, and a B.S. in Public Administration, bringing together engineering, business, and systems thinking.
+What I enjoy most about engineering is understanding how things work, questioning assumptions, and finding better ways to solve problems. I'm particularly interested in AI agents, model evaluation, software architecture, and the challenges of building and maintaining complex systems.
+I'm always learning, experimenting, and improving the way I build software.
 
 ### Technical Expertise
 
