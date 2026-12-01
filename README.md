@@ -8,7 +8,7 @@
 
 <sub>NEW YORK CITY</sub>
 
-<p><a href="https://github.com/yakutswe?tab=repositories">Explore projects ↗</a> &nbsp; · &nbsp; <a href="https://github.com/yakutswe">GitHub activity ↗</a></p>
+<p><a href="https://github.com/yakutswe?tab=repositories">Explore projects ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/z-marte-ms-cs-mba-3536332b5">GitHub activity ↗</a></p>
 
 </div>
 
@@ -54,11 +54,3 @@ Orchestration and governance across enterprise workflows.
 **[MissionLens ↗](https://github.com/yakutswe/missionlens)** &nbsp; · &nbsp; **Geospatial engineering**  
 Location-based reporting and evidence-linked mission workflows.  
 <sub>Python · FastAPI · PostGIS</sub>
-
-### Products in Development
-
-**Zee PM Desktop** &nbsp; · &nbsp; *In development*  
-A modular product-management workspace connecting conversations, priorities, planning, and execution.
-
-**SignalForge AI** &nbsp; · &nbsp; *Planned / next build*  
-A full-stack AI/ML product focused on evaluating signals, model quality, and product decisions.
