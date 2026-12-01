@@ -15,8 +15,13 @@
 ### About
 
 I'm a software engineer with a background in AI, full-stack development, backend systems, cloud infrastructure, and technical product development.
+
 I hold an M.S. in Computer Science, an MBA, and a B.S. in Public Administration, bringing together engineering, business, and systems thinking.
-What I enjoy most about engineering is understanding how things work, questioning assumptions, and finding better ways to solve problems. I'm particularly interested in AI agents, model evaluation, software architecture, and the challenges of building and maintaining complex systems.
+
+What I enjoy most about engineering is understanding how things work, questioning assumptions, and finding better ways to solve problems.
+
+I'm particularly interested in AI agents, model evaluation, software architecture, and the challenges of building and maintaining complex systems.
+
 I'm always learning, experimenting, and improving the way I build software.
 
 ### Technical Expertise
