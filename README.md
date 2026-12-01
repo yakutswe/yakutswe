@@ -32,7 +32,9 @@ I'm always learning, experimenting, and improving the way I build software.
 
 **Data & cloud** &nbsp; `PostgreSQL` `PostGIS` `Redis` `AWS` `GCP` `Docker`
 
-**AI & product** &nbsp; `LLMs` `RAG` `AI Agents` `Evaluation` `Product Discovery` `System Design`
+**AI & ML** &nbsp; `LLMs` `RAG` `AI Agents` `Evaluation` `Model Evaluation` 
+
+**Product** &nbsp; `Product Discovery` `Technical Product Development`
 
 ### Featured Engineering Projects
 
