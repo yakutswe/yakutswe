@@ -40,17 +40,17 @@ I'm always learning, experimenting, and improving the way I build software.
 
 ### Featured Engineering Projects
 
-**[ZeeLM ↗](https://github.com/yakutswe/ZeeLM)** &nbsp; · &nbsp; **Local-first AI workspace**  
-Conversational AI, engineering tools, and product workflows.  
-<sub>TypeScript · Next.js · Ollama · Qwen3</sub>
+**[CaseFlow Platform ↗](https://github.com/yakutswe/caseflow-platform)** &nbsp; · &nbsp; **Legal data engineering**  
+Case ingestion, validation, metadata, and data-quality workflows.  
+<sub>Python · FastAPI · PostgreSQL</sub>
 
 **[AgentOps Foundry ↗](https://github.com/yakutswe/agentops-foundry)** &nbsp; · &nbsp; **AI agent operations**  
 Agent orchestration, evaluation, and governance workflows.  
 <sub>TypeScript · AI agents · Evaluation</sub>
 
-**[CaseFlow Platform ↗](https://github.com/yakutswe/caseflow-platform)** &nbsp; · &nbsp; **Legal data engineering**  
-Case ingestion, validation, metadata, and data-quality workflows.  
-<sub>Python · FastAPI · PostgreSQL</sub>
+**[ZeeLM ↗](https://github.com/yakutswe/ZeeLM)** &nbsp; · &nbsp; **Local-first AI workspace**  
+Conversational AI, engineering tools, and product workflows.  
+<sub>TypeScript · Next.js · Ollama · Qwen3</sub>
 
 **[Client Implementation Copilot ↗](https://github.com/yakutswe/client-implementation-copilot)** &nbsp; · &nbsp; **Integration readiness**  
 Schema validation, data mapping, and customer onboarding workflows.  
