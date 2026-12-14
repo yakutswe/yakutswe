@@ -2,11 +2,11 @@
 
 <p><strong><font size="6">Zee Marte</font></strong></p>
 
-<strong>Software Engineer · AI Systems · Forward Deployed Engineering</strong>
+<strong>Software Engineer | AI Systems, Safety & Security | Reinforcement Learning, Model Evaluation & Reliability</strong>
 
-<p>I build software, explore AI, and turn complex technical challenges into practical solutions.</p>
+<p>I build software and AI systems with a focus on reliability, security, and safety.</p>
 
-<sub>NEW YORK CITY</sub>
+<sub>New York City Metropolitan Area</sub>
 
 <p><a href="https://github.com/yakutswe?tab=repositories">Explore projects ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/z-marte-ms-cs-mba-3536332b5">GitHub activity ↗</a></p>
 
@@ -14,23 +14,36 @@
 
 ### About
 
-I'm a software engineer with a background in AI, full-stack development, backend systems, cloud infrastructure, and technical product development.
+My work spans backend engineering, distributed systems, and applied AI. I'm particularly interested in reinforcement learning, AI safety and security, and understanding how models behave, where they fail, and how we can improve them.
+
 I hold an M.S. in Computer Science, an MBA, and a B.S. in Public Administration, bringing together engineering, business, and systems thinking.
-What I enjoy most about engineering is understanding how things work, questioning assumptions, and finding better ways to solve problems.
-I'm particularly interested in AI agents, model evaluation, software architecture, and the challenges of building and maintaining complex systems.
-I'm always learning, experimenting, and improving the way I build software.
+
+I'm always learning, experimenting, and finding better ways to build reliable, secure, and responsible AI systems.
+
+## Research & Engineering Interests
+
+- Reinforcement learning (RL) and human feedback (RLHF)
+- AI safety, alignment, and security
+- Model evaluation and behavioral analysis
+- AI agents, reasoning, and tool use
+- Adversarial robustness and failure analysis
+- Human oversight and responsible AI
+- Distributed systems and fault tolerance
+- Secure software architecture and reliability
 
 ### Technical Expertise
 
-**Languages** &nbsp; `Python` `TypeScript` `JavaScript` `Go` `Rust` `C++` `Java` `SQL`
+**Languages** &nbsp; `Python` `TypeScript` `JavaScript` `SQL` `Go` `Rust` `C++` `Java`
 
-**Full-stack** &nbsp; `React` `Next.js` `FastAPI` `REST APIs` `Microservices`
+**Full-Stack** &nbsp; `React` `Next.js` `FastAPI` `REST APIs` `Microservices`
 
-**Data & cloud** &nbsp; `PostgreSQL` `PostGIS` `Redis` `AWS` `GCP` `Docker`
+**Data & Cloud** &nbsp; `PostgreSQL` `PostGIS` `Redis` `AWS` `GCP` `Docker`
 
-**AI & ML** &nbsp; `LLMs` `RAG` `AI Agents` `Tool Calling` `Model Evaluation` 
+**AI & ML** &nbsp; `LLMs` `RAG` `AI Agents` `Tool Calling` `Model Evaluation` `Workflow Orchestration`
 
-**Engineering** &nbsp; `System Design` `Software Architecture` `Automated Testing` `CI/CD`
+**AI Safety & Security** &nbsp; `Failure Analysis` `Behavioral Evaluation` `Human Oversight` `Data Privacy`
+
+**Engineering** &nbsp; `System Design` `Distributed Systems` `Software Architecture` `Automated Testing` `CI/CD`
 
 **Product** &nbsp; `Product Discovery` `Technical Product Development`
 
