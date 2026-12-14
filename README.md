@@ -17,7 +17,7 @@ My work spans backend engineering, distributed systems, and applied AI. I'm part
 I hold an M.S. in Computer Science, an MBA, and a B.S. in Public Administration, bringing together engineering, business, and systems thinking.
 I'm always learning, experimenting, and improving the way I build software.
 
-## Research & Engineering Interests
+### Research & Engineering Interests
 
 - Reinforcement learning and Reinforcement learning from human feedback
 - AI safety, alignment, and security
