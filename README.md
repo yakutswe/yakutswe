@@ -13,7 +13,6 @@
 </div>
 
 ### About
-
 My work spans backend engineering, distributed systems, and applied AI. I'm particularly interested in reinforcement learning, AI safety and security, and understanding how models behave, where they fail, and how we can improve them.
 
 I hold an M.S. in Computer Science, an MBA, and a B.S. in Public Administration, bringing together engineering, business, and systems thinking.
