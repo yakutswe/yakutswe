@@ -13,13 +13,13 @@
 </div>
 
 ### About
-My work spans backend engineering, distributed systems, and applied AI. I'm particularly interested in reinforcement learning, AI safety and security, and understanding how models behave, where they fail, and how we can improve them.
+My work spans backend engineering, distributed systems, and applied AI. I'm particularly interested in how AI models learn, behave, and fail, and how we can improve them through evaluation and reinforcement learning.
 I hold an M.S. in Computer Science, an MBA, and a B.S. in Public Administration, bringing together engineering, business, and systems thinking.
-I'm always learning, experimenting, and finding better ways to build reliable, secure, and responsible AI systems.
+I'm always learning, experimenting, and improving the way I build software.
 
 ## Research & Engineering Interests
 
-- Reinforcement learning (RL) and Reinforcement learning from human feedback (RLHF)
+- Reinforcement learning and Reinforcement learning from human feedback
 - AI safety, alignment, and security
 - Model evaluation and behavioral analysis
 - AI agents, reasoning, and tool use
