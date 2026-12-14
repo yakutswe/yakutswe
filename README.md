@@ -19,7 +19,7 @@ I'm always learning, experimenting, and finding better ways to build reliable, s
 
 ## Research & Engineering Interests
 
-- Reinforcement learning (RL) and human feedback (RLHF)
+- Reinforcement learning (RL) and Reinforcement learning from human feedback (RLHF)
 - AI safety, alignment, and security
 - Model evaluation and behavioral analysis
 - AI agents, reasoning, and tool use
@@ -53,19 +53,3 @@ Case ingestion, validation, metadata, and data-quality workflows.
 **[AgentOps Foundry ↗](https://github.com/yakutswe/agentops-foundry)** &nbsp; · &nbsp; **AI agent operations**  
 Agent orchestration, evaluation, and governance workflows.  
 <sub>TypeScript · AI agents · Evaluation</sub>
-
-**[ZeeLM ↗](https://github.com/yakutswe/ZeeLM)** &nbsp; · &nbsp; **Local-first AI workspace**  
-Conversational AI, engineering tools, and product workflows.  
-<sub>TypeScript · Next.js · Ollama · Qwen3</sub>
-
-**[Client Implementation Copilot ↗](https://github.com/yakutswe/client-implementation-copilot)** &nbsp; · &nbsp; **Integration readiness**  
-Schema validation, data mapping, and customer onboarding workflows.  
-<sub>Python · FastAPI</sub>
-
-**[Capability OS ↗](https://github.com/yakutswe/capability-os)** &nbsp; · &nbsp; **Multi-agent workflows**  
-Orchestration and governance across enterprise workflows.  
-<sub>TypeScript</sub>
-
-**[MissionLens ↗](https://github.com/yakutswe/missionlens)** &nbsp; · &nbsp; **Geospatial engineering**  
-Location-based reporting and evidence-linked mission workflows.  
-<sub>Python · FastAPI · PostGIS</sub>
